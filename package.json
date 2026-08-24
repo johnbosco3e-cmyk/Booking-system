@@ -1,0 +1,16 @@
+{
+  "name": "booking-system",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "db:generate": "npm run db:generate -w @booking/db",
+    "db:migrate": "npm run db:migrate -w @booking/db",
+    "db:studio": "npm run db:studio -w @booking/db"
+  },
+  "engines": { "node": ">=20" }
+}
